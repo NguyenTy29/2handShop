@@ -1,0 +1,166 @@
+<mxfile host="app.diagrams.net" modified="2023-10-27T09:00:00.000Z" agent="Gemini-AI-Assistant" etag="new_etag_value" version="22.0.8" type="device">
+  <diagram name="Page-1" id="C_9_DxL5Xj_Z_0_y_I4kS">
+    <mxGraphModel dx="1434" dy="786" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Actors -->
+        <mxCell id="actorBuyer" value="Người mua" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" parent="1" vertex="1">
+          <mxGeometry x="50" y="450" width="50" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="actorSeller" value="Người bán" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" parent="1" vertex="1">
+          <mxGeometry x="50" y="250" width="50" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="actorAdmin" value="Quản trị viên" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" parent="1" vertex="1">
+          <mxGeometry x="50" y="50" width="50" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- Buyer Use Cases -->
+        <mxCell id="useCaseRegister" value="Đăng ký" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="250" y="350" width="140" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="useCaseLogin" value="Đăng nhập" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="250" y="450" width="140" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="useCaseLogout" value="Đăng xuất" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="250" y="550" width="140" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="useCaseViewProductDetails" value="Xem chi tiết sản phẩm" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="450" y="350" width="140" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="useCaseAddToCart" value="Thêm vào giỏ hàng" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="450" y="450" width="140" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="useCaseMakePayment" value="Thanh toán" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="450" y="550" width="140" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="useCaseViewOrderHistory" value="Xem lịch sử đơn hàng" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="450" y="650" width="140" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="useCaseViewEditProfileBuyer" value="Xem/Sửa hồ sơ (Người mua)" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="250" y="650" width="140" height="70" as="geometry" />
+        </mxCell>
+
+        <!-- Seller Use Cases -->
+        <mxCell id="useCaseAddProduct" value="Thêm sản phẩm" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="250" y="150" width="140" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="useCaseEditProduct" value="Sửa sản phẩm" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="250" y="250" width="140" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="useCaseDeleteProduct" value="Xóa sản phẩm" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="450" y="150" width="140" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="useCaseViewProductsSeller" value="Xem sản phẩm (Người bán)" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="450" y="250" width="140" height="70" as="geometry"/>
+        </mxCell>
+         <mxCell id="useCaseManageOrders" value="Quản lý đơn hàng" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="650" y="200" width="140" height="70" as="geometry"/>
+        </mxCell>
+
+
+        <!-- Admin Use Cases -->
+        <mxCell id="useCaseManageUsers" value="Quản lý người dùng" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="250" y="50" width="140" height="70" as="geometry" />
+        </mxCell>
+         <mxCell id="useCaseManageAllProducts" value="Quản lý tất cả sản phẩm" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="450" y="50" width="140" height="70" as="geometry"/>
+        </mxCell>
+
+
+        <!-- Common Use Case -->
+        <mxCell id="useCaseChatbox" value="Sử dụng Chatbox" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="350" y="750" width="140" height="70" as="geometry" />
+        </mxCell>
+
+        <!-- Associations Buyer -->
+        <mxCell id="assocBuyerRegister" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="actorBuyer" target="useCaseRegister">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="assocBuyerLogin" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="actorBuyer" target="useCaseLogin">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="assocBuyerLogout" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="actorBuyer" target="useCaseLogout">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="assocBuyerViewProductDetails" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="actorBuyer" target="useCaseViewProductDetails">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="assocBuyerAddToCart" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="actorBuyer" target="useCaseAddToCart">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="assocBuyerMakePayment" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="actorBuyer" target="useCaseMakePayment">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="assocBuyerViewOrderHistory" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="actorBuyer" target="useCaseViewOrderHistory">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="assocBuyerViewEditProfile" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="actorBuyer" target="useCaseViewEditProfileBuyer">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="assocBuyerChatbox" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="actorBuyer" target="useCaseChatbox">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Associations Seller -->
+        <mxCell id="assocSellerAddProduct" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="actorSeller" target="useCaseAddProduct">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="assocSellerEditProduct" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="actorSeller" target="useCaseEditProduct">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="assocSellerDeleteProduct" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="actorSeller" target="useCaseDeleteProduct">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="assocSellerViewProducts" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="actorSeller" target="useCaseViewProductsSeller">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+         <mxCell id="assocSellerManageOrders" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="actorSeller" target="useCaseManageOrders">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="assocSellerChatbox" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="actorSeller" target="useCaseChatbox">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+         <mxCell id="assocSellerLogin" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="actorSeller" target="useCaseLogin">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="150" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="assocSellerLogout" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="actorSeller" target="useCaseLogout">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="150" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+
+        <!-- Associations Admin -->
+        <mxCell id="assocAdminManageUsers" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="actorAdmin" target="useCaseManageUsers">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="assocAdminManageAllProducts" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="actorAdmin" target="useCaseManageAllProducts">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="assocAdminChatbox" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="actorAdmin" target="useCaseChatbox">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="assocAdminLogin" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="actorAdmin" target="useCaseLogin">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="150" y="100" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="assocAdminLogout" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="actorAdmin" target="useCaseLogout">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="150" y="100" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+
+        <!-- System Boundary -->
+         <mxCell id="UMLSystemBoundary" value="Hệ thống E-commerce" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;fillColor=none;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="20" width="650" height="850" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile> 
